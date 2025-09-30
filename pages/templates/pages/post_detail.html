@@ -1,0 +1,17 @@
+{% extends 'core/base.html' %}
+{% block title %}Detalle{% endblock %}
+{% block content %}
+<h2>{{ object.title }}</h2>
+<p><em>{{ object.subtitle }}</em></p>
+{% if object.image %}
+    <p><a href="{{ object.image.url }}" target="_blank">ver archivo adjunto</a></p>
+{% endif %}
+<div>{{ object.content|safe }}</div>
+<p>Publicado: {{ object.created_at|date:"d/m/Y H:i" }} por {{ object.author.username }}</p>
+{% if user == object.author %}
+    <p>
+        <a href="{% url 'pages:update' object.pk %}">Editar</a> |
+        <a href="{% url 'pages:delete' object.pk %}">Borrar</a>
+    </p>
+{% endif %}
+{% endblock %}

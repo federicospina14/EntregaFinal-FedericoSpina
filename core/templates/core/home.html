@@ -1,0 +1,24 @@
+{% extends 'core/base.html' %}
+{% block title %}Inicio{% endblock %}
+{% block content %}
+
+<section class="hero">
+    <h1>Bienvenidos a BookBlog</h1>
+    <p class="lead">
+        Un espacio para compartir y debatir sobre tus <strong>libros</strong>, 
+        <strong>revistas</strong>, <strong>cómics</strong> y <strong>mangas</strong> favoritos.
+    </p>
+    <p>
+        Aquí podés publicar reseñas, impresiones rápidas o recomendaciones, y descubrir nuevas lecturas 
+        gracias a la comunidad. Mantenemos todo simple: entrás con tu cuenta, creás una “page” (post) con 
+        título, subtítulo, contenido enriquecido y, si querés, un archivo adjunto. También podés editar o 
+        borrar tus publicaciones cuando estés logueado.
+    </p>
+    <p>
+        Si es tu primera vez, te invitamos a <a href="/accounts/signup/">crear tu cuenta</a> 
+        o a <a href="/accounts/login/">iniciar sesión</a>. ¡Que disfrutes la lectura!
+    </p>
+</section>
+
+<p><a href="/pages/">Ir al listado de Pages</a></p>
+{% endblock %}

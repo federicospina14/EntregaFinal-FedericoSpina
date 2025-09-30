@@ -1,0 +1,23 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<h2>Perfil</h2>
+
+<div style="display:flex; align-items:center; gap:14px; margin-bottom:14px;">
+    {% if request.user.profile.avatar %}
+        <img class="avatar-thumb" src="{{ request.user.profile.avatar.url }}" alt="avatar">
+    {% else %}
+        <div class="avatar-fallback">{{ request.user.username|slice:":1"|upper }}</div>
+    {% endif %}
+    <div>
+        <div><strong>Usuario:</strong> {{ request.user.username }}</div>
+        <div><strong>Email:</strong> {{ request.user.email }}</div>
+    </div>
+</div>
+
+<p><strong>Bio:</strong> {{ request.user.profile.bio }}</p>
+<p><strong>Link:</strong> {{ request.user.profile.link }}</p>
+<p><strong>Cumpleaños:</strong> {{ request.user.profile.birthday }}</p>
+
+<p><a href="{% url 'accounts:profile_edit' %}">Editar perfil</a> |
+    <a href="{% url 'accounts:password_change' %}">Cambiar contraseña</a></p>
+{% endblock %}

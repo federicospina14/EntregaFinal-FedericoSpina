@@ -1,0 +1,13 @@
+{% extends 'core/base.html' %}
+{% block title %}Acerca de mí{% endblock %}
+{% block content %}
+<h2>Acerca de mí</h2>
+
+<p><strong>Hola, soy Federico Spina.</strong> Este blog nace como proyecto final para practicar Django de forma simple y funcional. Me apasiona la lectura (libros, cómics y manga) y usar la programación para organizar y compartir recomendaciones.</p>
+
+<h3>Sobre el proyecto</h3>
+<p>La app está construida con <strong>Django 5.2.6</strong>, usa herencia de templates, autenticación y perfiles de usuario. El modelo principal de “pages” (posts) permite publicar contenido enriquecido y adjuntar archivos. Implementé listado, detalle y CRUD con permisos (solo el autor puede editar/borrar), además de una mensajería simple entre usuarios.</p>
+
+<h3>Aprendizajes</h3>
+<p>Migraciones, rutas y vistas basadas en clases con mixins, formularios con archivos, manejo de estáticos/media, mensajes del sistema y autorización básica. Próximos pasos: categorías, comentarios y despliegue.</p>
+{% endblock %}

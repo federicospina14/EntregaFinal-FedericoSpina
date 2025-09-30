@@ -1,0 +1,9 @@
+{% extends 'core/base.html' %}
+{% block title %}Borrar{% endblock %}
+{% block content %}
+<h2>¿Seguro que querés borrar "{{ object.title }}"?</h2>
+<form method="post">{% csrf_token %}
+    <button type="submit">Sí, borrar</button>
+    <a href="{% url 'pages:detail' object.pk %}">Cancelar</a>
+</form>
+{% endblock %}
